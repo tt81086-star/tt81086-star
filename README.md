@@ -14,11 +14,11 @@ Personal notes and open-source work. **Not official TokenLat or LatCraft.**
 - English notes (dev.to): https://dev.to/tokenlat
 - X: https://x.com/TokenLat
 
-## Open source (coming soon)
+## Open source
 
-- `tokenlat-recipes` — field notes for TokenLat APIs: built-in `web_search` on the Responses API, function calling, running LatCraft workflows with a PAT, and practical 401/402/502 checks.
-- `lisisi-latcraft-skills` — minimal helpers + skills for connecting LatCraft workflows and agents to coding clients.
-- `latcraft-workflow-recipes` — rule-workflow recipes: verdict grading, red-line routing, evidence grading, context budget, closeout checks.
-- `ai-employee-ops-playbook` — an operations handbook for AI employees (public rewrite).
+- **[tokenlat-recipes](https://github.com/tt81086-star/tokenlat-recipes)** — **live now**: small, tested TokenLat API recipes. First one is built-in `web_search` on the Responses API — runnable code, real run records and honest gotchas (including 401/402/403/404/429 checks).
+- `lisisi-latcraft-skills` *(in progress)* — minimal helpers + skills for connecting LatCraft workflows and agents to coding clients.
+- `latcraft-workflow-recipes` *(in progress)* — rule-workflow recipes: verdict grading, red-line routing, evidence grading, context budget, closeout checks.
+- `ai-employee-ops-playbook` *(in progress)* — an operations handbook for AI employees (public rewrite).
 
 > Personal practice, not TokenLat official. Code: MIT. Docs: CC BY 4.0. Third-party names and links belong to their owners.
